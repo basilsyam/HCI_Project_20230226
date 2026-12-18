@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5faf9">
+  <meta name="description" content="نموذج تجريبي لتجربة حجز المواعيد الطبية وإدارة العيادات.">
+  <title>ClinicConnect | رعاية أقرب إليك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <a class="brand" href="#" onclick="go('home');return false" aria-label="ClinicConnect - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span>Clinic<span>Connect</span><small>رعاية أقرب إليك</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <button class="nav-link" data-nav="home" onclick="go('home')">الرئيسية</button>
+      <button class="nav-link" data-nav="bookings" onclick="go('bookings')">حجوزاتي</button>
+      <button class="nav-link" data-nav="admin" onclick="go('admin')">لوحة العيادة</button>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-button" onclick="document.body.classList.toggle('large')" aria-label="تكبير أو تصغير الخط" title="تكبير الخط">أ+</button>
+      <button class="icon-button" onclick="document.body.classList.toggle('contrast')" aria-label="تبديل التباين العالي" title="تباين عالٍ">◐</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div id="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+  <footer class="site-footer">
+    <span class="footer-brand">✚ ClinicConnect</span>
+    <span>نموذج تعليمي ببيانات افتراضية · لا تستخدم بيانات شخصية حقيقية</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
